@@ -1,0 +1,22 @@
+<svg width="100" height="50" viewBox="0 0 100 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_20626_267302)">
+<rect width="100" height="50" fill="#CF7B5A" fill-opacity="0.2"/>
+<line x1="10.5" y1="1" x2="10.5" y2="49" stroke="#CF7B5A" stroke-opacity="0.2"/>
+<line x1="20.5" y1="1" x2="20.5" y2="49" stroke="#CF7B5A" stroke-opacity="0.2"/>
+<line x1="30.5" y1="1" x2="30.5" y2="49" stroke="#CF7B5A" stroke-opacity="0.2"/>
+<line x1="40.5" y1="1" x2="40.5" y2="49" stroke="#CF7B5A" stroke-opacity="0.2"/>
+<line x1="50.5" y1="1" x2="50.5" y2="49" stroke="#CF7B5A" stroke-opacity="0.2"/>
+<line x1="60.5" y1="1" x2="60.5" y2="49" stroke="#CF7B5A" stroke-opacity="0.2"/>
+<line x1="70.5" y1="1" x2="70.5" y2="49" stroke="#CF7B5A" stroke-opacity="0.2"/>
+<line x1="80.5" y1="1" x2="80.5" y2="49" stroke="#CF7B5A" stroke-opacity="0.2"/>
+<line x1="90.5" y1="1" x2="90.5" y2="49" stroke="#CF7B5A" stroke-opacity="0.2"/>
+</g>
+<rect x="0.5" y="0.5" width="99" height="49" stroke="#CF7B5A" stroke-opacity="0.2"/>
+<path d="M35.9749 31.9749C34.608 33.3417 32.392 33.3417 31.0251 31.9749L27.0251 27.9749C25.6583 26.608 25.6583 24.392 27.0251 23.0251L31.0251 19.0251C32.392 17.6583 34.608 17.6583 35.9749 19.0251C36.7858 19.8361 37.1156 20.9459 36.9643 22H70.5C72.433 22 74 23.567 74 25.5C74 27.433 72.433 29 70.5 29H36.9643C37.1156 30.0541 36.7858 31.1639 35.9749 31.9749Z" fill="#1E2027"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M33.8536 21.1464C34.0488 21.3417 34.0488 21.6583 33.8536 21.8536L30.7071 25H70.5C70.7761 25 71 25.2239 71 25.5C71 25.7761 70.7761 26 70.5 26H30.7071L33.8536 29.1464C34.0488 29.3417 34.0488 29.6583 33.8536 29.8536C33.6583 30.0488 33.3417 30.0488 33.1464 29.8536L29.1464 25.8536C28.9512 25.6583 28.9512 25.3417 29.1464 25.1464L33.1464 21.1464C33.3417 20.9512 33.6583 20.9512 33.8536 21.1464Z" fill="#CF7B5A" fill-opacity="0.5"/>
+<defs>
+<clipPath id="clip0_20626_267302">
+<rect width="100" height="50" fill="white"/>
+</clipPath>
+</defs>
+</svg>

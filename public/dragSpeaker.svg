@@ -1,0 +1,14 @@
+<svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_19610_263623)">
+<circle opacity="0.8" cx="4" cy="4" r="3.5" transform="matrix(0.707107 -0.707107 -0.707107 -0.707107 15 20.6565)" stroke="#CF7B5A" stroke-opacity="0.5"/>
+<circle cx="1" cy="1" r="0.5" transform="matrix(0.707107 -0.707107 -0.707107 -0.707107 15 16.4143)" stroke="#CF7B5A" stroke-opacity="0.5"/>
+<circle opacity="0.45" cx="7" cy="7" r="6.5" transform="matrix(0.707107 -0.707107 -0.707107 -0.707107 14.9998 24.8997)" stroke="#CF7B5A" stroke-opacity="0.5"/>
+<circle opacity="0.1" cx="10" cy="10" r="9.5" transform="matrix(0.707107 -0.707107 -0.707107 -0.707107 15 29.1421)" stroke="#CF7B5A" stroke-opacity="0.5"/>
+</g>
+<path d="M10.117 12.2387C9.96046 12.0821 9.69265 12.1914 9.69027 12.4128L9.65064 16.1069L7.56604 18.1974C7.28317 18.4811 7.14174 18.8296 7.14174 19.2431C7.14174 19.656 7.28317 20.0043 7.56604 20.2879L9.70864 22.437C9.99151 22.7207 10.342 22.8625 10.7602 22.8625C11.1783 22.8625 11.5288 22.7207 11.8117 22.437L13.8778 20.3651L17.5902 20.3121C17.8112 20.3089 17.9197 20.0416 17.7634 19.8853L10.117 12.2387Z" fill="#CF7B5A" fill-opacity="0.5"/>
+<defs>
+<clipPath id="clip0_19610_263623">
+<rect width="10" height="20" fill="white" transform="matrix(0.707107 -0.707107 -0.707107 -0.707107 22.071 22.071)"/>
+</clipPath>
+</defs>
+</svg>
